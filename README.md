@@ -1,28 +1,24 @@
-# it-portfolio
-# Linda Mxolisi Nkosi
+# 💻 IT & Systems Analysis Portfolio
 
-## IT Support | Desktop Support | Systems Analysis
+Welcome to my professional technical portfolio! I am an entry-level Information Technology professional specializing in **Systems Analysis, Database Management, and Infrastructure Support**. I bring a strong, structured academic baseline combined with industry-standard technical validations.
 
-Business Systems undergraduate with experience in:
+---
 
-- Systems Analysis
-- SQL
-- Microsoft Excel
-- Network Architecture
-- Business Process Analysis
-- HTML & CSS
-- Technical Documentation
+## 🎓 Education & Academic Foundations
+* **Qualification:** Bachelor of Information Technology in Business Systems (In Progress)
+* **Institution:** IIE Rosebank College (NQF Level 7)
+* **Academic Milestones:** Successfully completed **255 cumulative credits** with a **82% Pass with Distinction in Databases** and a **68% in Mathematical Principles**.
 
-## Certifications
+## 🛠️ Technical Competencies & Skills Matrix
+* **Core Frameworks:** Systems Analysis & Design, Software Development Life Cycle (SDLC) Mapping, Business Process Analysis.
+* **Data Management:** Microsoft SQL Server, Relational Database Design, Data Normalization (3NF), Query Optimization.
+* **Infrastructure & Security:** Network Architecture Troubleshooting, Basic Routing/Switching Protocols, Security Blueprint Auditing.
+* **Productivity Engines:** Advanced Microsoft Excel (Data Visualizations, VLOOKUPs, Advanced Functions).
 
-- GoSkills Excel in an Hour (94%)
+## 🥇 Industry Certifications
+* **Cisco Networking Academy:** Networking Basics
+* **Cisco Networking Academy:** Introduction to Cybersecurity
+* **GoSkills Professional Training:** Advanced Microsoft Excel (94% Confirmed Exam Score)
 
-## Current Focus
-
-- IT Support
-- Desktop Support
-- Service Desk
-- Junior Systems Analyst
-
-Connect with me on LinkedIn:
-https://linkedin.com/in/linda-mxolisi-bb4610183
+---
+*Looking for entry-level opportunities, internships, and technical support pathways in the Gauteng / Pretoria region.*
